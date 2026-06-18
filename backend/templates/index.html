@@ -1,0 +1,43 @@
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>name</title>
+    <style>
+        body{
+            font-family: 'Courier New', Courier, monospace;
+            display: flex;
+            background-color: #111;
+            color: aqua;
+        }
+
+        input, button{
+            padding: 8px;
+            margin: 5px;
+            border-radius: 20px;
+        }
+
+        .result{
+            margin-top: 20px;
+            font-size: 24px;
+            color: green;
+        }
+
+    </style>
+</head>
+<body>
+    <h2>نام خود را وارد کنید</h2>
+
+    <form action="/submit" method="post">
+        <input type="text" name="username" placeholder="نام شما..." required>
+        <button type="submit">ارسال</button>
+    </form>
+
+    {% if name %}
+        <div class="result">
+            <strong>{{ name }}</strong> خوش آمدی!
+        </div>
+    {% endif %}
+
+</body>
+</html>
